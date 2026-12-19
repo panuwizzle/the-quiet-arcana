@@ -37,3 +37,13 @@ Open [localhost:8000](http://localhost:8000/). No build step or package installa
 The project is dedicated to the public domain under [CC0 1.0 Universal](LICENSE).
 
 Card artwork comes from [Rider-Waite Smith Tarot Cards (CC0) via luciellaes](https://luciellaes.itch.io/rider-waite-smith-tarot-cards-cc0).
+
+## Install and use offline
+
+Open the HTTPS site online and wait for **พร้อมใช้ออฟไลน์**. This confirms the page, all 78 card faces, the card back, meanings, manifest, and icons are cached. Google Fonts are optional; system fonts work offline.
+
+Use your browser's Install app / Add to Home Screen / Create shortcut command. On iPhone or iPad, use Safari → Share → Add to Home Screen. Icons are provided at 192 and 512 pixels, with a separate 180-pixel Apple Touch icon.
+
+For a travel check, close the app after it is ready, enable airplane mode, reopen from the home-screen icon, and draw and reveal all ten Celtic Cross cards. If preparation fails, reconnect and reload. Browser storage can be cleared or evicted; open online and check readiness again before travelling.
+
+Service workers require HTTPS or localhost; opening `index.html` directly does not install offline support. No hosting migration is needed. When changing app files or artwork, bump `CACHE_NAME` in `sw.js` to refresh the offline bundle. The new worker activates only after every required asset downloads successfully; older caches for this app are then removed.

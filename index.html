@@ -2,6 +2,10 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b19">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<script src="./pwa.js" defer></script>
 <title>ระหว่างเราและดวงดาว | Tarot Reading</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -23,6 +27,7 @@
 </head>
 <body>
 <header><div class="brand"><span>✳</span> THE QUIET ARCANA</div><div class="header-right">A MOMENT FOR YOURSELF &nbsp; ✦ &nbsp; TAROT READING</div></header>
+<p id="offline-status" role="status" aria-live="polite" style="padding:10px 6%;color:var(--muted);font-size:13px"></p>
 <main class="page">
 <section id="welcome" class="screen intro"><div class="intro-copy"><div class="eyebrow">✦ &nbsp; A LITTLE SPACE FOR CLARITY</div><h1>Look within,<br><em>find your way.</em></h1><div class="thai">ให้ไพ่เป็นเพื่อนในช่วงเวลาของคุณ</div><p class="description">หยุดพักสักครู่ ตั้งคำถามในใจ แล้วปล่อยให้ไพ่ชวนคุณสำรวจเรื่องราว มุมมอง และความเป็นไปได้ที่รออยู่</p><div class="spread-choice" role="radiogroup" aria-label="เลือกรูปแบบการเปิดไพ่"><label><input type="radio" name="spread" value="3">3 ใบ</label><label><input type="radio" name="spread" value="5">5 ใบ</label><label><input type="radio" name="spread" value="10" checked>Celtic Cross · 10 ใบ</label></div><button class="primary" id="start">เริ่มเปิดไพ่ &nbsp; ↗</button></div><div class="intro-art"><div class="orbit"></div><img class="hero-card" src="Cards/17-TheStar.jpg" alt="ไพ่ The Star"><div class="art-caption">TRUST YOUR OWN INNER LIGHT</div></div></section>
 <section id="selection" class="screen" hidden><div class="section-head"><div class="eyebrow">✦ &nbsp; YOUR READING BEGINS</div><h2>Choose your cards.</h2><p>ตั้งคำถามในใจ แล้วเลือกไพ่ที่รู้สึกเชื่อมโยงด้วย <span id="selection-total">10</span> ใบ</p><div class="divider">✦</div><div class="count"><strong id="count">00</strong> &nbsp; / &nbsp; <span id="count-total">10</span> CARDS SELECTED</div></div><div class="deck-wrap"><div id="deck" class="deck" aria-label="สำรับไพ่ เลือก 10 ใบ"></div></div><p class="hint">เลือกไพ่ทีละใบ &nbsp; · &nbsp; เลื่อนแนวนอนเพื่อดูไพ่ทั้งหมดบนมือถือ</p></section>
